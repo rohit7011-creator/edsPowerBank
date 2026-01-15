@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p148120-e1511460.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
+    url: "https://author-p148120-e1511460.adobeaemcloud.com/bin/franklin.delivery/rohit7011-creator/edsPowerBank/main"
     type: "markup"
     suffix: ".html"
